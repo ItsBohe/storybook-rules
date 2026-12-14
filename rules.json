@@ -409,7 +409,7 @@
    "audience": [
     "players"
    ],
-   "summary": "Abstain on purpose and say so, or it's a strike. Never abstain from two challenges in a row.",
+   "summary": "Abstain on purpose and say so, or it's a strike. No abstaining two in a row without a valid reason.",
    "keywords": [
     "abstain",
     "abstention",
@@ -432,7 +432,7 @@
      ]
     },
     {
-     "note": "You can't abstain from two challenges in a row, under any circumstances, at any point in the game. The only exception is a real emergency or other extenuating circumstance, and production decides what counts. Tell production before the deadline."
+     "note": "You can't abstain from two challenges in a row unless you give a valid reason why you can't complete the second one. \"I don't have time\" is not a valid reason. Give your reason in your submission channel when you abstain, before the deadline. Production decides whether it's valid."
     }
    ]
   },
@@ -1162,7 +1162,7 @@
   },
   {
    "date": "12/2026",
-   "change": "You can't abstain from two challenges in a row at any point in the game, unless production agrees there are extenuating circumstances."
+   "change": "You can't abstain from two challenges in a row unless you give production a valid reason why you can't complete the challenge. Not having time doesn't count."
   },
   {
    "date": "11/2026",
