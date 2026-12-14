@@ -1,6 +1,6 @@
 {
  "title": "Storybook Survivor Rules",
- "updated": "November 2026",
+ "updated": "December 2026",
  "url": "https://itsbohe.github.io/storybook-rules/",
  "groups": [
   "Start here",
@@ -36,6 +36,11 @@
    "label": "Challenges",
    "text": "No outside help: no AI, no friends, no editing tools",
    "section": "cheating"
+  },
+  {
+   "label": "AI",
+   "text": "Using AI in a challenge is a ban on the first offense",
+   "section": "ai"
   },
   {
    "label": "Talking",
@@ -256,8 +261,6 @@
    "keywords": [
     "cheat",
     "cheating",
-    "ai",
-    "chatgpt",
     "screenshot",
     "alt",
     "alt account",
@@ -277,9 +280,41 @@
       "You may copy and paste conversations, but leave out timestamps. Anything copy-pasted could have been edited by whoever sent it, so treat pasted conversations with caution.",
       "No alt accounts unless production approved it beforehand, which is very rare. Using one gets both the alt and your main account banned.",
       "Don't take advantage of host mistakes. If you notice one, tell production.",
-      "Don't get any help on a challenge that production hasn't explicitly allowed. That includes using AI to solve a puzzle you're meant to solve, editing a screenshot to change your score, or having a friend do a challenge for you.",
+      "Don't get any help on a challenge that production hasn't explicitly allowed. That includes editing a screenshot to change your score or having a friend do a challenge for you. Using AI is also a first-offense ban (see AI use in challenges).",
       "Hunting for loopholes (using clever wording or production's good nature to get around a rule) will be called out and stopped. Keep doing it and it's treated as cheating."
      ]
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "group": "Conduct",
+   "title": "AI use in challenges",
+   "audience": [
+    "players"
+   ],
+   "summary": "Using AI in a challenge is a ban on the first offense. No exceptions.",
+   "keywords": [
+    "ai",
+    "chatgpt",
+    "claude",
+    "gemini",
+    "copilot",
+    "chatbot",
+    "artificial intelligence",
+    "generated",
+    "ban",
+    "first offense"
+   ],
+   "body": [
+    {
+     "note": "Using AI while completing a challenge gets you banned on the first offense. No warnings, no strikes, no exceptions."
+    },
+    {
+     "p": "No AI use in completing a challenge, whatsoever. That covers any part of any challenge: chatbots like ChatGPT, image or text generators, AI editing tools, or anything else that does the thinking or the work for you."
+    },
+    {
+     "p": "If you're not sure whether a tool counts as AI, ask production before you use it."
     }
    ]
   },
@@ -374,7 +409,7 @@
    "audience": [
     "players"
    ],
-   "summary": "Abstain on purpose and say so, or it's a strike. No sitting out two in a row.",
+   "summary": "Abstain on purpose and say so, or it's a strike. Never abstain from two challenges in a row.",
    "keywords": [
     "abstain",
     "abstention",
@@ -393,8 +428,11 @@
       "To skip a challenge without a strike, you have to formally abstain: say clearly in your submission channel that you're abstaining, before the deadline.",
       "If you just don't submit, that's a DNS (did not submit) and you get a strike.",
       "When tribes have different numbers of players, the bigger tribes sit people out so every tribe competes with the same number.",
-      "During the tribe phase, you can't abstain or sit out two challenges in a row."
+      "During the tribe phase, you can't sit out two challenges in a row."
      ]
+    },
+    {
+     "note": "You can't abstain from two challenges in a row, under any circumstances, at any point in the game. The only exception is a real emergency or other extenuating circumstance, and production decides what counts. Tell production before the deadline."
     }
    ]
   },
@@ -1118,6 +1156,14 @@
   }
  ],
  "changelog": [
+  {
+   "date": "12/2026",
+   "change": "No AI use in challenges whatsoever. Using AI while completing a challenge is a ban on the first offense, with no exceptions. AI use now has its own section."
+  },
+  {
+   "date": "12/2026",
+   "change": "You can't abstain from two challenges in a row at any point in the game, unless production agrees there are extenuating circumstances."
+  },
   {
    "date": "11/2026",
    "change": "When more than one vote-modifying advantage is played at the same Tribal Council, they take effect in the order they were declared in submission channels."
